@@ -12,7 +12,7 @@ UI and keeps the stats. Your job only does the gameplay and pays the player.
 ### Preview Images
 
 ![Preview 1](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_meteo-jobtablet_02.png)
-![Preview 2](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_v2.9.0_01.png)
+![Preview 2](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_meteo-jobtablet_01.png)
 ![Preview 3](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_meteo-jobtablet_03.png)
 
 ## How a job works
