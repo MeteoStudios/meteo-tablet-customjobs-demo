@@ -1,4 +1,4 @@
-# [jobtabletdemo]
+# jobtablet demo
 
 Example jobs for **meteo-jobtablet**. Copy one to make your own job. The tablet shows the
 UI and keeps the stats. Your job only does the gameplay and pays the player.
@@ -8,6 +8,12 @@ UI and keeps the stats. Your job only does the gameplay and pays the player.
 | meteo-jobservice-demo | solo dispatch | has a "clock in, accept task" loop, played alone (like Taxi). **Start here.** |
 | meteo-jobservice-group-demo | group dispatch | is the same but a group can do it together (like Cleaning). |
 | meteo-jobservice-simple-demo | no dispatch | has no clock in - you just report work when it happens (like Fishing). |
+
+### Preview Images
+
+![Preview 1](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_meteo-jobtablet_02.png)
+![Preview 2](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_v2.9.0_01.png)
+![Preview 3](https://r2.fivemanage.com/ND1ABtrhOCiEbMgp1LFCW/updates/update_meteo-jobtablet_03.png)
 
 ## How a job works
 
